@@ -2,4 +2,4 @@ A simple munkireport module has been written to show which computers that have B
 
 https://github.com/precursorca/bluesky_module
 
-![BlueSky Module Report](BlueSky_module.png)
+![BlueSky Module Report](https://raw.githubusercontent.com/precursorca/bluesky_module/main/BlueSky_module.png)
